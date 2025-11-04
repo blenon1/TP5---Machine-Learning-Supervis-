@@ -1,0 +1,11 @@
+# Environnements virtuels
+venv/
+__pycache__/
+
+# Fichiers temporaires
+*.pyc
+*.pyo
+*.DS_Store
+
+# Données sensibles
+assets/*.csv
